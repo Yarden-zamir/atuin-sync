@@ -1,13 +1,13 @@
 ---
 name: kitshn
-description: Deploy an app repo with kitshn 2, publish pages and files as an agent, or debug a failed kitshn deploy. Use when a repo has or needs kitshn.config.ts, when a task names kitshn, kit.yarden-zamir.com or a kitshn card, circle or deploy. Not for KitSHn 1 repos with .kitshn.yaml.
+description: Deploy an app repo with kitshn 2, publish pages and files as an agent, or debug a failed kitshn deploy. Use when a repo has or needs kitshn.config.ts, when a task names kitshn, kitshn.yarden-zamir.com or a kitshn card, circle or deploy. Not for KitSHn 1 repos with .kitshn.yaml.
 license: MIT
 ---
 <!-- kitshn edge-5156a69eb82c. Update it with: kitshn skill install --repo -->
 
 # kitshn
 
-kitshn 2 deploys apps from GitHub to Cloudflare and to the owner's machines. A map decides who can open each app: a card inside a circle is shared with that circle. The admin and the map are at `kit.<zone>`, for Yarden `https://kit.yarden-zamir.com`.
+kitshn 2 deploys apps from GitHub to Cloudflare and to the owner's machines. A map decides who can open each app: a card inside a circle is shared with that circle. The admin and the map are at `kit.<zone>`, for Yarden `https://kitshn.yarden-zamir.com`.
 
 The source of truth is the [kitshn docs](https://github.com/Yarden-zamir/kitshn/blob/main/docs/README.md). Their `K-` numbers name each rule, and the index names the file of each number. Read the requirement before you rely on a detail here. `kitshn --help` lists the commands of the CLI that you have.
 
