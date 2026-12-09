@@ -37,7 +37,7 @@ extra_headers_env = { "CF-Access-Client-Secret" = "ATUIN_CF_ACCESS_CLIENT_SECRET
 ## Backups
 
 kitshn backs up the volume every day to encrypted R2 snapshots (K-1811).
-To restore, open the card on the [kitshn map](https://kit.yarden-zamir.com), choose **Backups…**, then **Restore**.
+To restore, open the card on the [kitshn map](https://kitshn.yarden-zamir.com), choose **Backups…**, then **Restore**.
 kitshn takes a `before-restore` snapshot first, so you can undo a restore.
 See [backups and restore](https://github.com/Yarden-zamir/kitshn/blob/main/docs/internals/logs-and-backups.md#backups) (K-1815 to K-1820).
 
